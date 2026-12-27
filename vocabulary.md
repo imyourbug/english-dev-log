@@ -72,3 +72,5 @@
 - hand over
 - align on
 - keep everyone in the loop
+- manage to
+- team lead
