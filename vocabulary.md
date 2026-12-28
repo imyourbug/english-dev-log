@@ -74,3 +74,19 @@
 - keep everyone in the loop
 - manage to
 - team lead
+
+## Week 3: System Design
+
+- high-level overview
+- request flow
+- under the hood
+- stateless
+- entry point
+- at a high level
+- route traffic to
+- hit the database
+- sticky session
+- take a shortcut
+- turn out to be
+- raise a risk
+- place an order
