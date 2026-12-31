@@ -103,3 +103,18 @@
 - go on leave
 - because of
 - spend time doing
+- scale horizontally / scale out
+- scale vertically / scale up
+- offload
+- asynchronous processing
+- cache invalidation
+- push a message to a queue
+- background worker
+- cache hit / cache miss
+- fall back to
+- stale data
+- TTL (time to live)
+- buy time
+- the number of
+- go down / slow down
+- within (ten minutes)
