@@ -90,3 +90,16 @@
 - turn out to be
 - raise a risk
 - place an order
+- throughput
+- latency
+- spike in traffic
+- single point of failure
+- hit a limit
+- requests per second
+- p99 latency
+- max out
+- under heavy load
+- rate limit
+- go on leave
+- because of
+- spend time doing
